@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace ShoppingListSample.Wpf8
+namespace ShoppingListSample.Wpf
 {
     /// <summary>
     /// Interaction logic for App.xaml

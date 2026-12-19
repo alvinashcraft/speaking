@@ -4,7 +4,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
 
-namespace ShoppingListSample.Wpf8
+namespace ShoppingListSample.Wpf
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

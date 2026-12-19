@@ -36,6 +36,5 @@
     <Platform Solution="*|x86" Project="x86" />
     <Deploy />
   </Project>
-  <Project Path="ShoppingListSample.Wpf8/ShoppingListSample.Wpf8.csproj" />
-  <Project Path="ShoppingListSample.Wpf9/ShoppingListSample.Wpf10.csproj" />
+  <Project Path="ShoppingListSample.Wpf/ShoppingListSample.Wpf.csproj" />
 </Solution>
